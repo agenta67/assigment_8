@@ -1,9 +1,9 @@
 import java.util.ArrayList;
 import java.util.Scanner;
-class Student {
+class GradeStudent {
     String name, surname;
     int grade;
-    Student(String name, String surname, int grade) {
+    GradeStudent(String name, String surname, int grade) {
         this.name = name;
         this.surname = surname;
         this.grade = grade;
@@ -16,14 +16,14 @@ public class Task1 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
-        ArrayList<Student> students = new ArrayList<>();
+        ArrayList<GradeStudent> students = new ArrayList<>();
         for (int i = 0; i < n; i++) {
             String name = sc.next();
             String surname = sc.next();
             int grade = sc.nextInt();
-            students.add(new Student(name, surname, grade));
+            students.add(new GradeStudent(name, surname, grade));
         }
-        for (Student s : students) {
+        for (GradeStudent s : students) {
             if (s.grade > 75) {
                 System.out.println(s);
             }
