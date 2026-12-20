@@ -20,6 +20,9 @@ public class Task5 {
         BankAccount account = new BankAccount("ACC-1", initialBalance);
         while (sc.hasNext()) {
             String action = sc.next();
+            if (action.equals("end")) {
+                break;
+            }
             int amount = sc.nextInt();
             if (action.equals("deposit")) {
                 account.deposit(amount);
