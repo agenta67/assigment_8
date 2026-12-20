@@ -1,12 +1,10 @@
 import java.util.Scanner;
 class Point {
     int x, y;
-
     Point(int x, int y) {
         this.x = x;
         this.y = y;
     }
-
     double distance(Point p) {
         int dx = p.x - this.x;
         int dy = p.y - this.y;
